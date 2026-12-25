@@ -5,15 +5,13 @@ import MetricsLiveReadout from "@/components/sections/metrics/MetricsLiveReadout
 import TestimonialPaperCarousel from "@/components/sections/testimonial/TestimonialPaperCarousel";
 import FaqPaperAccordion from "@/components/sections/faq/FaqPaperAccordion";
 import ContactInlineField from "@/components/sections/contact/ContactInlineField";
-import ParticleDriftStage from "@/components/kit/ParticleDriftStage";
+import StrandField from "@/components/kit/StrandField";
 import LoaderParticleCount from "@/components/loaders/LoaderParticleCount";
 
 export default function HomePage() {
   return (
     <>
-      <ParticleDriftStage
-        variant="drift"
-      />
+      <StrandField />
 
       <LoaderParticleCount
         brand="OsloUtvikler"
