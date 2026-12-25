@@ -12,9 +12,9 @@
 :root {
   --primary-cta: #faeff3;
   --primary-cta-text: #070305;
-  --secondary-cta: #150c10;
+  --secondary-cta: #1c0a0e;
   --secondary-cta-text: #faeff3;
-  --background-accent: #ff7aa8;
+  --background-accent: #e61c38;
 
   --background: #070305;
   --foreground: #faeff3;
@@ -26,25 +26,25 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #180e13;
+  --muted: #1c0a0e;
   --muted-foreground: #ad9ea4;
-  --accent: var(--background-accent);
-  --accent-foreground: #070305;
+  --accent: #e61c38;
+  --accent-foreground: #ffffff;
   --deep: #040103;
   --deep-foreground: #faeff3;
-  --destructive: #ff6b6b;
-  --destructive-foreground: #020405;
-  --border: #33262c;
-  --input: #252b2c;
-  --ring: var(--primary-cta);
+  --destructive: #ff2a4b;
+  --border: #3c1c24;
+  --input: #2b171c;
+  --ring: #e61c38;
 
-  --particle-a: #ff7aa8;
-  --particle-b: #a24dff;
-  --particle-c: #ffc2dc;
-  --particle-d: #ff4f7a;
-  --aurora-1: #5c1530;
-  --aurora-2: #7a2a5a;
-  --aurora-3: #2a1a50;
+  --particle-a: #ff2a4b;
+  --particle-b: #dc2626;
+  --particle-c: #ff6b81;
+  --particle-d: #991b1b;
+  --aurora-1: #6b0c1a;
+  --aurora-2: #801020;
+  --aurora-3: #4a0610;
+  --strand-tint: #ff3b56;
 
   --font-heading: "Unbounded", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Geist", "Helvetica Neue", Helvetica, Arial, sans-serif;

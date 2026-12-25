@@ -8,15 +8,15 @@ type FooterDriftProps = {
 };
 
 export default function FooterDrift({
-  brand = "Drift",
+  brand = "OsloUtvikler",
   logoSrc,
-  note = "A particle layer that reads your visitors and answers in motion.",
+  note = "Vi bygger digitale løsninger som skaper ekte resultater.",
   columns = [
-    { title: "Engine", links: [{ text: "Overview", href: "#" }, { text: "Shapes", href: "#" }, { text: "Pointer field", href: "#" }, { text: "Performance", href: "#" }] },
-    { title: "Studio", links: [{ text: "Work", href: "#" }, { text: "Team", href: "#" }, { text: "Journal", href: "#" }] },
-    { title: "Connect", links: [{ text: "Instagram", href: "#" }, { text: "LinkedIn", href: "#" }, { text: "Dribbble", href: "#" }] },
+    { title: "Navigasjon", links: [{ text: "Hjem", href: "#home" }, { text: "Om oss", href: "#stars" }, { text: "Tjenester", href: "#services" }, { text: "Resultater", href: "#galaxy" }] },
+    { title: "Utforsk", links: [{ text: "Omtaler", href: "#testimonial" }, { text: "FAQ", href: "#faq" }, { text: "Kontakt oss", href: "#contact" }] },
+    { title: "Kontakt", links: [{ text: "Instagram", href: "https://instagram.com/lagernettsider.oslo" }, { text: "405 53 725", href: "tel:40553725" }, { text: "Send e-post", href: "mailto:omer.bajrami11@icloud.com" }] },
   ],
-  copyright = "© 2026 Drift Studio",
+  copyright = "© 2026 OsloUtvikler. Alle rettigheter reservert.",
   className,
 }: FooterDriftProps) {
   return (

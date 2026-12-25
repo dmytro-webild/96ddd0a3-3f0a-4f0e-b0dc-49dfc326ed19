@@ -23,12 +23,12 @@ type TestimonialPaperCarouselProps = {
 };
 
 const TestimonialPaperCarousel = ({
-  tag = "Clients",
-  title = "What teams say",
+  tag = "Kunder",
+  title = "Hva kundene våre sier",
   items = [
-    { quote: "We stopped arguing about which number was right. Now we argue about what to do with it.", name: "Lina Osei", role: "Head of Finance" },
-    { quote: "The forecasts were live in three weeks, and they have beaten our old model every month since.", name: "Jonas Reid", role: "COO" },
-    { quote: "Our analysts ask questions in plain words and get an answer with its sources in seconds.", name: "Mara Voss", role: "Data Lead" },
+    { quote: "OsloUtvikler bygde vår moderne nettside på rekordtid. Våre konverteringer på nett ble doblet i løpet av den første måneden.", name: "Lina Osei", role: "Daglig leder" },
+    { quote: "Deres skreddersydde design og utvikling forvandlet vår digitale tilstedeværelse. Teamet er utrolig profesjonelt.", name: "Jonas Reid", role: "Driftsdirektør" },
+    { quote: "Det var sømløst å jobbe med OsloUtvikler. De forvandlet vårt konsept til en lynrask og flott plattform.", name: "Mara Voss", role: "Designleder" },
   ],
   ariaLabel,
   className,
@@ -95,8 +95,9 @@ const TestimonialPaperCarousel = ({
                   <blockquote className="text-balance text-[length:var(--text-h3)] font-light leading-[1.3] [overflow-wrap:anywhere]">{`“${item.quote}”`}</blockquote>
                   <div className="mt-auto flex items-center gap-4 border-t border-border pt-4">
                     {item.imageSrc && (
-                      <div className="relative isolate size-12 shrink-0 overflow-hidden bg-[radial-gradient(120%_90%_at_70%_20%,color-mix(in_srgb,var(--accent)_70%,white),color-mix(in_srgb,var(--accent)_45%,var(--deep))_45%,var(--deep))]">
-                        <Media src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover mix-blend-multiply brightness-90 contrast-[1.4] grayscale" />
+                      <div className="relative isolate size-12 shrink-0 overflow-hidden rounded-[var(--radius-image)] bg-[radial-gradient(120%_90%_at_70%_20%,#ff1e42,#801020_45%,var(--deep))]">
+                        <Media src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover mix-blend-multiply brightness-90 contrast-[1.4] sepia-[0.3] hue-rotate-[-30deg]" />
+                        <div aria-hidden="true" className="absolute inset-0 bg-red-600/20 pointer-events-none mix-blend-screen" />
                       </div>
                     )}
                     <div className="flex min-w-0 flex-col gap-0.5">
@@ -116,7 +117,7 @@ const TestimonialPaperCarousel = ({
             <div className="flex shrink-0 items-center gap-1.5">
               <button
                 type="button"
-                aria-label="Previous testimonial"
+                aria-label="Forrige omtale"
                 disabled={!canPrev}
                 onClick={() => emblaApi?.scrollPrev()}
                 className="flex size-10 cursor-pointer items-center justify-center border border-border transition-colors duration-300 hover:bg-foreground hover:text-background disabled:cursor-default disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-foreground"
@@ -125,7 +126,7 @@ const TestimonialPaperCarousel = ({
               </button>
               <button
                 type="button"
-                aria-label="Next testimonial"
+                aria-label="Neste omtale"
                 disabled={!canNext}
                 onClick={() => emblaApi?.scrollNext()}
                 className="flex size-10 cursor-pointer items-center justify-center border border-border transition-colors duration-300 hover:bg-foreground hover:text-background disabled:cursor-default disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-foreground"

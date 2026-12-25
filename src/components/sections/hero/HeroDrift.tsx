@@ -16,23 +16,23 @@ type HeroDriftProps = {
 };
 
 export default function HeroDrift({
-  title = "Building Your Digital Future",
+  title = "Bygger din digitale fremtid",
   titleBefore,
   titleWords,
   titleAfter,
-  description = "It follows your pointer, your scroll and your pause, and it moves in reply.",
-  tags = ["Particle engine", "Scroll morphs", "Pointer field"],
-  primaryButton = { text: "Start a project", href: "#contact" },
+  description = "Vi bygger digitale løsninger som skaper resultater.",
+  tags = ["Webutvikling", "Kreativt design", "Digitale løsninger"],
+  primaryButton = { text: "Kontakt oss", href: "#contact" },
   secondaryButton,
   introDelay = 0,
   className,
 }: HeroDriftProps) {
-  const defaultWords = ["Digital Future", "Digital Solutions", "Digital Presence", "Digital Reality"];
-  const derivedBefore = titleBefore ?? (title.includes("Digital Future") ? title.replace("Digital Future", "").trim() : title);
+  const defaultWords = ["Digitale fremtid", "Digitale løsninger", "Digitale tilstedeværelse", "Digitale virkelighet"];
+  const derivedBefore = titleBefore ?? (title.includes("Bygger din") ? title.replace("Bygger din", "").trim() : title);
   const wordsToType = titleWords ?? defaultWords;
 
   return (
-    <section aria-label="Introduction" data-drift="hero" className={`relative h-svh min-h-[40rem] overflow-x-clip ${className ?? ""}`}>
+    <section aria-label="Introduksjon" data-drift="hero" className={`relative h-svh min-h-[40rem] overflow-x-clip ${className ?? ""}`}>
       <div className="mx-auto flex h-full w-[var(--container)] flex-col pb-7 pt-24 lg:pb-[1.625rem] lg:pt-[15svh]">
         <BlurReveal delay={introDelay} className="max-w-[16ch]">
           <TypewriterText

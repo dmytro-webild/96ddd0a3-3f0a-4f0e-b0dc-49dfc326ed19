@@ -10,15 +10,15 @@ export default function Layout() {
           brand="OsloUtvikler"
           navItems={[
             {
-              name: "Home",
+              name: "Hjem",
               href: "#home"
             },
             {
-              name: "About",
+              name: "Om oss",
               href: "#stars"
             },
             {
-              name: "Services",
+              name: "Tjenester",
               href: "#services"
             },
             {
@@ -27,7 +27,7 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "Get in Touch",
+            text: "Ta kontakt",
             href: "#contact"
           }}
         />
@@ -38,34 +38,34 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterDrift
           brand="OsloUtvikler"
-          note="We build digital solutions that create real results. High-performance websites, modern creative design, and tailored solutions for your business."
+          note="Vi bygger digitale løsninger som skaper ekte resultater. Ytelsessterke nettsider, moderne design og skreddersydde løsninger for din bedrift."
           columns={[
             {
-              title: "Navigation",
+              title: "Navigasjon",
               links: [
                 {
-                  text: "Home",
+                  text: "Hjem",
                   href: "#home"
                 },
                 {
-                  text: "About Us",
+                  text: "Om oss",
                   href: "#stars"
                 },
                 {
-                  text: "Services",
+                  text: "Tjenester",
                   href: "#services"
                 },
                 {
-                  text: "Results",
+                  text: "Resultater",
                   href: "#galaxy"
                 }
               ]
             },
             {
-              title: "Explore",
+              title: "Utforsk",
               links: [
                 {
-                  text: "Testimonials",
+                  text: "Omtaler",
                   href: "#testimonial"
                 },
                 {
@@ -73,13 +73,13 @@ export default function Layout() {
                   href: "#faq"
                 },
                 {
-                  text: "Contact Us",
+                  text: "Kontakt oss",
                   href: "#contact"
                 }
               ]
             },
             {
-              title: "Connect",
+              title: "Kontakt",
               links: [
                 {
                   text: "Instagram",
@@ -90,13 +90,13 @@ export default function Layout() {
                   href: "tel:40553725"
                 },
                 {
-                  text: "Email Us",
+                  text: "Send e-post",
                   href: "mailto:omer.bajrami11@icloud.com"
                 }
               ]
             }
           ]}
-          copyright="© 2026 OsloUtvikler. All rights reserved."
+          copyright="© 2026 OsloUtvikler. Alle rettigheter reservert."
         />
       </footer>
     </div>
