@@ -1,8 +1,12 @@
 import BlurReveal from "@/components/kit/BlurReveal";
 import StarButton from "@/components/kit/StarButton";
+import TypewriterText from "@/components/showcase/TypewriterText";
 
 type HeroDriftProps = {
   title?: string;
+  titleBefore?: string;
+  titleWords?: string[];
+  titleAfter?: string;
   description?: string;
   tags?: string[];
   primaryButton?: { text: string; href: string };
@@ -12,7 +16,10 @@ type HeroDriftProps = {
 };
 
 export default function HeroDrift({
-  title = "Motion that answers back",
+  title = "Building Your Digital Future",
+  titleBefore,
+  titleWords,
+  titleAfter,
   description = "It follows your pointer, your scroll and your pause, and it moves in reply.",
   tags = ["Particle engine", "Scroll morphs", "Pointer field"],
   primaryButton = { text: "Start a project", href: "#contact" },
@@ -20,10 +27,22 @@ export default function HeroDrift({
   introDelay = 0,
   className,
 }: HeroDriftProps) {
+  const defaultWords = ["Digital Future", "Digital Solutions", "Digital Presence", "Digital Reality"];
+  const derivedBefore = titleBefore ?? (title.includes("Digital Future") ? title.replace("Digital Future", "").trim() : title);
+  const wordsToType = titleWords ?? defaultWords;
+
   return (
     <section aria-label="Introduction" data-drift="hero" className={`relative h-svh min-h-[40rem] overflow-x-clip ${className ?? ""}`}>
       <div className="mx-auto flex h-full w-[var(--container)] flex-col pb-7 pt-24 lg:pb-[1.625rem] lg:pt-[15svh]">
-        <BlurReveal as="h1" words={title} delay={introDelay} className="max-w-[11ch] text-balance text-[length:var(--text-display)]" />
+        <BlurReveal delay={introDelay} className="max-w-[16ch]">
+          <TypewriterText
+            as="h1"
+            before={derivedBefore}
+            words={wordsToType}
+            after={titleAfter}
+            className="text-balance text-[length:var(--text-display)]"
+          />
+        </BlurReveal>
         <div className="flex-1" />
         <div className="relative">
           <div aria-hidden="true" className="absolute -left-[50vw] -right-[50vw] top-0 h-px bg-border lg:bg-[linear-gradient(90deg,var(--border)_0_33%,transparent_33%_67%,var(--border)_67%)]" />

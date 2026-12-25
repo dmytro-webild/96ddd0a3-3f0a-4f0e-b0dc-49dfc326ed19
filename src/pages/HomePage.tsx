@@ -21,7 +21,13 @@ export default function HomePage() {
 
       <div id="home" data-webild-section="HeroDrift" data-webild-section-id="HeroDrift-1" data-section="home">
         <HeroDrift
-          title="Building Your Digital Future"
+          titleBefore="Building Your"
+          titleWords={[
+            "Digital Future",
+            "Digital Solutions",
+            "Digital Presence",
+            "Digital Reality"
+          ]}
           description="We build digital solutions that create results. Your idea, our development, one digital result."
           tags={[
             "Web Development",
