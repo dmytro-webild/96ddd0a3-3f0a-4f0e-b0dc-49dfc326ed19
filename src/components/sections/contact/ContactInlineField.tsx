@@ -21,14 +21,14 @@ type ContactInlineFieldProps = {
 };
 
 const ContactInlineField = ({
-  title = "Let's talk.",
-  namePlaceholder = "Name",
-  emailPlaceholder = "Email",
-  buttonText = "Contact us",
-  successText = "Thanks, we will write back within a day.",
-  errorText = "Add an email address so we can reply.",
-  sendingText = "Sending...",
-  sendErrorText = "Not sent, please try again",
+  title = "La oss bygge noe sammen.",
+  namePlaceholder = "Ditt navn",
+  emailPlaceholder = "Din e-post",
+  buttonText = "Send melding",
+  successText = "Takk! Vi svarer deg så snart som mulig.",
+  errorText = "Vennligst oppgi en gyldig e-postadresse.",
+  sendingText = "Sender...",
+  sendErrorText = "Feil ved sending. Vennligst prøv igjen.",
   onSubmit,
   ariaLabel,
   className,

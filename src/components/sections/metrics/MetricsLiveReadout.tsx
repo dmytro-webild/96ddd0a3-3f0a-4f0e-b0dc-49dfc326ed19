@@ -25,15 +25,15 @@ const FORMAT: Record<Live, (n: number) => string> = {
 };
 
 const DEFAULT_ITEMS: Item[] = [
-  { value: "64k", label: "Live particles", live: "count" },
-  { value: "8.3", label: "Frame time, ms", live: "frameMs" },
-  { value: "0.4", label: "First frame, secs", live: "firstFrame" },
-  { value: "120", label: "Frames per sec", live: "fps" },
+  { value: "64k", label: "Aktive partikler", live: "count" },
+  { value: "8.3", label: "Rammetid (ms)", live: "frameMs" },
+  { value: "0.4", label: "Første bilde (sek)", live: "firstFrame" },
+  { value: "120", label: "Bilder per sekund", live: "fps" },
 ];
 
 const MetricsLiveReadout = ({
-  title = "Every pointer, a reply",
-  description = "Each particle on this page is drawn live. The numbers below are measured in your browser as you read.",
+  title = "Vi leverer resultater",
+  description = "Dokumentert kvalitet og presisjon i alt vi gjør.",
   items = DEFAULT_ITEMS,
   ariaLabel,
   className,

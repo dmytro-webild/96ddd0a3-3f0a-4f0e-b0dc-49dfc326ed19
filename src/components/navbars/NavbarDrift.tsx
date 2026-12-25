@@ -12,15 +12,15 @@ type NavbarDriftProps = {
 };
 
 export default function NavbarDrift({
-  brand = "Drift",
+  brand = "OsloUtvikler",
   logoSrc,
   navItems = [
-    { name: "Home", href: "#home" },
-    { name: "Engine", href: "#engine" },
-    { name: "Work", href: "#work" },
-    { name: "About", href: "#about" },
+    { name: "Hjem", href: "#home" },
+    { name: "Om oss", href: "#stars" },
+    { name: "Tjenester", href: "#services" },
+    { name: "FAQ", href: "#faq" },
   ],
-  primaryButton = { text: "Contact", href: "#contact" },
+  primaryButton = { text: "Ta kontakt", href: "#contact" },
   className,
 }: NavbarDriftProps) {
   const [open, setOpen] = useState(false);
@@ -53,7 +53,7 @@ export default function NavbarDrift({
               </>
             )}
           </a>
-          <nav aria-label="Main" className="hidden items-center gap-[1.625rem] min-[94.5rem]:flex">
+          <nav aria-label="Hovedmeny" className="hidden items-center gap-[1.625rem] min-[94.5rem]:flex">
             {navItems.map((item) => (
               <a key={item.href + item.name} href={item.href} className="whitespace-nowrap text-[length:var(--text-small)] text-muted-foreground transition-colors duration-300 hover:text-foreground focus-visible:text-foreground focus-visible:outline-none">
                 {item.name}
@@ -67,7 +67,7 @@ export default function NavbarDrift({
             </a>
             <button
               type="button"
-              aria-label={open ? "Close menu" : "Open menu"}
+              aria-label={open ? "Lukk meny" : "Åpne meny"}
               aria-expanded={open}
               onClick={() => setOpen((v) => !v)}
               className="relative flex aspect-square h-full items-center justify-center shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--foreground)_40%,transparent)] min-[94.5rem]:hidden"
@@ -79,7 +79,7 @@ export default function NavbarDrift({
         </div>
         <div className={`grid transition-[grid-template-rows] duration-500 ease-[var(--ease-out)] lg:absolute lg:right-[-1px] lg:top-full lg:mt-[7px] lg:w-[22rem] lg:bg-background min-[94.5rem]:hidden ${open ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`} inert={!open}>
           <div className="overflow-hidden">
-            <nav aria-label="Mobile" className="flex flex-col border-t border-border px-4 pb-4 pt-2 lg:border">
+            <nav aria-label="Mobilmeny" className="flex flex-col border-t border-border px-4 pb-4 pt-2 lg:border">
               {navItems.map((item) => (
                 <a key={item.href + item.name} href={item.href} onClick={() => setOpen(false)} className="border-b border-border py-3.5 text-[length:var(--text-h3)] font-light tracking-[-0.03em]">
                   {item.name}

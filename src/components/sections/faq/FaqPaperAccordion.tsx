@@ -15,15 +15,15 @@ type FaqPaperAccordionProps = {
 };
 
 const DEFAULT_ITEMS: Item[] = [
-  { title: "What exactly is this?", description: "A particle layer for websites. One cloud of points takes a new shape for each section and answers the pointer as people move across it." },
-  { title: "Does it run on older phones?", description: "Yes. Phones draw fewer particles at a lower pixel ratio, and the scene pauses when the tab is hidden." },
-  { title: "Is it accessible?", description: "All the content is ordinary text. With reduced motion turned on, the shapes still change but nothing drifts or swirls." },
-  { title: "Can it take my own shape?", description: "Any 3D model in the library can become the cloud: the page samples points across its surface when it loads." },
+  { title: "Hvordan kommer jeg i gang?", description: "Kontakt oss via skjemaet eller e-post for å avtale en uforpliktende samtale." },
+  { title: "Hvor lang tid tar et typisk prosjekt?", description: "Tidslinjen avhenger av omfang og kompleksitet, men tar vanligvis 4 til 8 uker." },
+  { title: "Tilbyr dere vedlikehold og oppfølging?", description: "Ja, vi tilbyr kontinuerlig støtte, oppdateringer og optimalisering." },
+  { title: "Hvilke teknologier bruker dere?", description: "Vi bygger lynraske nettsider og løsninger ved hjelp av moderne rammeverk tilpasset dine forretningsmål." },
 ];
 
 const STAR = "M11 2v18M2 11h18M4.6 4.6l12.8 12.8M17.4 4.6 4.6 17.4";
 
-const FaqPaperAccordion = ({ title = "Questions people ask", items = DEFAULT_ITEMS, ariaLabel, className }: FaqPaperAccordionProps) => {
+const FaqPaperAccordion = ({ title = "Ofte stilte spørsmål", items = DEFAULT_ITEMS, ariaLabel, className }: FaqPaperAccordionProps) => {
   const [open, setOpen] = useState(0);
   const id = useId();
 
